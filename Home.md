@@ -1,4 +1,2 @@
 Welcome to the mega-golf-josh-ed-and-Ryan wiki!
-This Golf game is wood-themed with some simple and complex levels.
-My two levels are based on the lowest amount of strokes possible where you have to get the ball around a medium and large-sized course in the least amount of strokes possible. 
-
+This Golf game is wood-themed with some simple and complex levels. As a team, we have made different levels of difficulty and size instead of going overboard and adding lots of assets and animations in we decided to go with a more classic approach to mini-golf.  
