@@ -1,1 +1,1 @@
-Test
+For level two I wanted something simple but have a small twist that would be easy for the player to understand. I took inspiration from the wooden labyrynth toys. This familiarity will make the players avoid the holes to reach their goal.  ![](https://cdn.discordapp.com/attachments/764927778713763871/812279439131017267/unknown.png)
