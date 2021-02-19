@@ -1,0 +1,1 @@
+I wanted to start with something simple and easy with the first level. Getting a hole in one is really easy, it also eases the player into the controls. The level was designed with simplicity in mind. The slope demonstrates the physics of the level. Here is the basic sketch of the level![Simplicity was key](https://discord.com/channels/@me/764032758578020362/812340716160155648)
